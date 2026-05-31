@@ -1,0 +1,61 @@
+# Ruben's Guide to Standard Med
+[color=#aaaaaa]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+[head=1]Ruben's Guide to Standard Med[/head]
+[color=#aaaaaa]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/color]
+Congratulations, by printing this informative guide you are on your way to enter the medical field!
+
+
+[italic]First things first:[/italic]
+Usually in medical you are to fix any and all injuries, physical and mental!(though usually physical) and if done properly,[bold]no one[/bold] should die without coming back by evac!
+
+This guide is written assuming you know the basics, but still need help with what is what! If anything more is needed to be known, ask your nearest senior physician or doctor!
+[head=3]BASIC MATERIALS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+What you should normally have
+1:PDA with MedTek as one of it's programs
+2:Medical Belt with bottles/topicals [bold]OR[/bold] a EMT belt
+3:Injector(be a needle or pen, allows for quicker access to the bloodstream)
+
+Those 3 items are what EVERY active doctor should have, and allows quick access to treatment.
+
+There is 2 different types of medication that doesn't involve Cryo or Cloning(which this won't go into):[bold]Topicals[/bold] and [bold]Chems/Medicine[/bold]
+
+The rule of thumb for topicals is that they are used on [bold]Dead[/bold] to heal rapidly, but if you must, you can use it in emergencies!
+
+Chems heal small or specific damages a lot faster, but need to be made by the chemist first! I will not go into that, but know that they should have it prepared! When using chems, [bold] use your syringe to get enough of the chemical to heal the wound, but NOT OD![/bold] Otherwise, it would cause more harm than it is healing!
+
+
+
+[head=3]BASIC MEDICINES[/head]  [color=#e5e5e5]██████████████████████████[/color]
+How to read this section:
+Each entry will contain a chemicals name, usage (usually what damage it treats), overdose amount (N/A if there is none)
+
+[color=#3a1d8a]██ DYLOVENE | POISON | 20u[/color]
+
+[color=#ffaa00]██ BICARIDINE | BRUTE | 15u[/color]
+
+[color=#215263]██ DERMALINE | BURNS | 10u[/color]
+
+
+Some chemicals use other chemicals as precursors, which generally is not made, but can act as a supplement in dire situations (though they are less effective in most cases), For example: Kelotane is a precursor to Dermaline, and Hydronalin is a precursor to...
+
+[color=#bd5902]██ ARITHRAZINE | RADIATION | No OD, but it does deal BRUTE damage gradually[/color]
+[15 silicon + 15 potassium + 15 nitrogen + 45 radium] +
+90 hydrogen
+
+
+[color=#0041a8]██ DEXALIN | AIRLOSS | 20u[/color]
+
+[color=#7AD3FF]██ SALINE | BLOODLOSS | NO OD[/color]
+
+[bold]NOTE: DEX AND SALINE ARE DEADLY TO BIRD-LIKE SPECIES, KNOW WHO YOUR PATIENT IS AND USE AMOXLA AS A SUBSTITUTE IF THEY REQUIRE IT![/bold]
+
+These 6 chems are known as the basics, and usually are made round start! Make sure to fill your bottles with these if there are not better alternatives, and especially the first 3!!
+
+Some chemicals have conditions to their healing. Tricordrazine will only heal if a patients total damage is below 50, but it will heal all the basic damage types.
+
+[color=#00e5ff]██ TRICORDRAZINE | BASIC DAMAGE | Heals all basic damage when under 50[/color]
+[italic]medbots inject this normally! good for healing low damage![/italic]
+[color=#731024]██ INAPROVALINE | ASPHYXIATION | No OD, but only works when in critical condition[/color]
+
+Those are all the most important basic chemicals, though each station could have their own and more advanced chems.
+Congratulations if you have made it to this point of the guide, you are already more competent than what you were before! If you still have questions on things in your workplace, [bold] consult a senior physician, doctor, or even the CMO![/bold] Everyone is new one time in their lives, so don't be afraid to ask!

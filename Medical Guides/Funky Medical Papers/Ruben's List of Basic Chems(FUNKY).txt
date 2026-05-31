@@ -1,0 +1,35 @@
+# Ruben's List of Basic Chems(FUNKY)
+[color=#aaaaaa]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+[head=1]Ruben's List of Basic Chems[/head]
+[color=#aaaaaa]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/color]
+Hello! This is to personally give some chemists in the sector more information on chems that are not common in other sectors!
+
+[head=3]BASIC CHEMS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+Generally is produced around start right after the basics! Very efficient, but takes time
+
+[bold][bullet/]Lenturi|General burn, 20OD(minor)[5u=15dmg each][/bold]
+30 sulf. acid, 30 chlorine, 30 oxygen=90u
+[bold][bullet/]Aiuri|General light burn, 20OD[5u=10dmg each][/bold]
+30 welding fuel, 30 ammonia, 30 hydrogen=90u
+
+[bold][bullet/]Libital|Brute,20OD[5u=30dmg][/bold]
+30 nitrogen, 30 oil, 30 oxygen=90u
+[bold][bullet/]Probital|Major Brute,20OD[5u=45dmg][/bold]
+Acetone|30 oil, 30 welding fuel, 30 oxygen+[bold]cold(for oil)[/bold]=90u
+30 acetone, 30 copper, 30 phosphorus=90u
+
+[bold][bullet/]Multiver|Poison 20OD[5u=25dmg][/bold]
+30 table salt, 30 oil, 30 silicon=90u
+
+[bold] The chems that are the same as other stations are as follows:
+[bullet/]Arith|Rads, no OD, does brute
+[bullet/]Saline|Blood replacement
+[bullet/]Dexalin(NOT +)|Airloss 20OD[5u=50 airloss]
+
+[head=3]STANDARD COMBOS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+Since burn meds and brute meds are separated, they can be mixed together for a quicker effect
+
+It is generally as follows
+
+[bullet/]Brute Mix(1:1 lib & Prob)|Brute 40OD
+[bullet/]Burn Mix(1:1 Lent & Aiuri)|Burn 40OD

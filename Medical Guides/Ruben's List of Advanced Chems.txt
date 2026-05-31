@@ -1,0 +1,94 @@
+# Ruben's List of Advanced Chems
+[color=#aaaaaa]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+[head=1]Ruben's List of Advanced Chems[/head]
+[color=#aaaaaa]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/color]
+Hello! This is to give more experienced chemists in the sector more information on chems that are not used in any other station!
+
+[head=3]VIRUS CHEMS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+While this is generally basic, I am including it here for those unaware of its existance, and need to learn it!
+
+[bold][bullet/]Immurin(base chem)|30 Sugar, 30 Inaprov, 30 Iron=90u[/bold]
+
+[bold][bullet/]Devirate(Anti-Viral, poisons)|60 Immurin, 30 Copper=60u[/bold]
+
+[bold][bullet/]Spaceacillin(Anti-Bacterial)|60 Immurin, 30 Dylo=90u[/bold]
+
+[head=3]TIER 3 CHEMICALS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+Generally is produced around start right after the basics! Very efficient, but takes time
+
+[bold][bullet/]Salicyic Acid|Major Brute,25OD[/bold]
+Florosulfuric acid|25 fluoride,25 potassium,25 hydrogen,25 Sulf. Acid=100u
+Sodium Hydroxide|50 hydroxide, 50 Sodium=100u
+-25 Tanex. Acid,25 Fluro. Acid,25 Sodium Hydroxide,25 Bic+[bold]HOTPLATE[/bold]=100u
+
+[bold][bullet/]Oxan|Major Burn, 25OD[/bold]
+Sodium Carbonate|25ammonia,25salt,25carbon,25oxygen=100u
+Phenol|50 Hydroxide, 50 Benzene=100u
+-25 Sodium Carbonate,25 Lepo, 25 Phenol, 25 derma=100u
+
+[bold][bullet/]Artiplate|Bleeding+blood, 10OD[/bold]
+-15 Saline, 10 Tanex. acid, 5 Iron, 5 Copper=60u
+
+[bold][bullet/]Pent acid|Rads+poison major,clears blood[/bold]
+Polytinic Acid|30sulf. acid,30plasma,30potassium=90u
+Cyanide|30ammonia,30oil,30oxygen+[bold]HOTPLATE[/bold]=90u
+Haloperidol[bold](DO COLD OR IT BLOWS)[/bold]|20aluminum,20clorine,20fluoride,20oil,20pot. iodine
+Pot. Iodine|50 Potassium, 50 Iodine=100u
+-25pot.Iodine,25 Cyanide,25 Pent. Acid, 25 Haloperiodol=100u
+
+[bold][bullet/]Atropine|Crit 35OD[/bold]
+Acetone|30oil,30 welding fuel, 30 oxygen=60u
+Diethlamine|50 ammonia,50 ethanol=100u
+-25 Acetone, 25 Diethylamine, 25 Phenol, 25 Ethanol=100u
+
+[head=3]TIER 4 CHEMICALS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+These should [bold] NOT BE PRODUCED FOR GENERAL MEDICATION[/bold], but if you have time and supplies, this can heal in a pinch. Just is very expensive
+
+[bold][bullet/]Aluite|core ingredient[/bold], needs to be [bold]cold[/bold] so use Cryostyline for it
+Sodium Poly.|50oxygen,25sodium,25nitrogen=100u
+-60aluminum,20phenol,20 Sodium Poly.=60u
+
+[bold][bullet/]Cryostaline|Cools misture with oxygen or Iodine[/bold]
+-5ice,5plasma,5nitro=5u
+[italic]make sure to use on a room temp beaker as to quicken the process(1u chemmaster, add cryostaline to cool, then use in chem-master to solidify temp)[/italic]
+
+[bold][bullet/]Procenyl Lazide(BRUTE 6OD, 3u=30DMG each)[/bold]
+Sludge|50 aluite, 20 uranium, 20 Sodium Carbonate, 10phenol+[bold]HOTPLATE[/bold]=100u
+-Centrifuge sludge below 200k temp([italic]30u=15u+reusable waste[/italic])
+
+[bold][bullet/]Ebifin(Burns 4OD, 3u=30 heat, 24cold+shock,18caustic)[/bold]
+-50 aluite,20gold,20sigy,10silicon+[bold]HOTPLATE[/bold]=25u
+[bolditalic]processes quickly and cleans T4 chems on use, only use enough![/bolditalic]
+[italic]Ebi's OD is extremely damaging to the point of gibbing with enough uses(30blunt per OD)![/italic]
+
+[bold][bullet/]Syriniver(Poison 6OD,3u=36poison)[/bold]
+Diphenhydramine|20 Diethylamine, 20 Oil, 20 Salt, 20 Carbon, 20 Ethanol+[bold]HOTPLATE(no sun)[/bold]=30u
+-50 Aluite, 20 Diphen, 20 Silver, 10 Fluoride+[bold]COLD(<200K)[/bold]=50u
+
+[head=3]USEFUL CHEMS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+
+[bold][bullet/][bold]Ephidrine|Speed/Stimulant,20OD[/bold]
+Diethylamine| 50 Ammonia, 50 Ethanol=100u
+Oil| 25 Welding Fuel, 25 Carbon, 25 Hydrogen=75u(burns on high temp)
+-25 Oil, 25 Diethylamine, 25 Hydrogen, 25 Sugar=100u
+
+[bold][bullet/][bold]Desoxyphedrine|Meth, poison 30OD{cut 4meth:3dylo for use}[/bold]
+
+[head=3]SPRAY CHEMS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+[italic]Credit to Ray-KTH, a fellow chemist in my sector, for the information on these procedures[/italic]
+
+These chems allow for application via spraybottle, good for healing many dead or if a hypo is not available.
+
+[bold][bullet/]STYPTIC|Blunt dmg[/bold]
+25 Aluminum,25 Hydroxide, 25 Sulfuric Acid, 25 Silicon=50u catalyst
+30u catalyst,30u blood, 30u sodium=3 crystals
+- Grind for Styptic power([italic]1 crystal=10u[/italic])
+
+[bold][bullet/]SILSUL|Heat+cold dmg{HOTPLATE}[/bold]
+20Silver, 20Chlorine, 20Ammonia, 20Oxygen, 20Sulfur=100u
+
+[bold][bullet/]SYNTHCELL|Rads[/bold]	
+Synth Meat|
+10Carbon, 10 blood, 10 phenol, 10 sodium poly=1 Synthmeat +5u hydrox
+-Grind meat for flesh([italic]3=60u+5protiens+5gastro[/italic])
+-centrifuge the flesh ([italic]30u=13.3u+carbon+hydrogen[/italic])

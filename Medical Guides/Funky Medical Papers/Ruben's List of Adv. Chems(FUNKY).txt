@@ -1,0 +1,45 @@
+# Ruben's List of Advanced Chems(Funky Edition)
+[color=#aaaaaa]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+[head=1]Ruben's List of Advanced Chems (Funky Edition)[/head]
+[color=#aaaaaa]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/color]
+Hello! This is to give more experienced chemists in the sector more information on chems that are not used in any other station!
+
+[head=3]TIER 3 CHEMICALS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+Generally is produced around start right after the basics! Very efficient, but takes time
+
+[bullet/]Salicyic Acid|Major Brute,15.5OD
+Probital|30 acetone, 30 copper, 30 phosphorus=90u
+25 phenol,25 probital, 25 sulfuric acid, 25 carbon=100u
+
+[bullet/]Oxan|Major Burn, 15.5OD
+Lenti(Basic burn)|30 sulfuric acid, 30 chlorine, 30 oxygen
+Phenol|50 Hydroxide, 50 Benzene=100u
+-50 carbon, 25 phenol, 25 lenturi=100u
+
+[bullet/]Pentetric Acid|Major Poison, 15.5 OD
+Multiver|30 salt, 30 oil, 30 silicon=90u
+15 multi,15silicon,15 oil,15 plasma, 15 ethanol=75u
+
+[bullet/]Salbutamol|Major Airloss, 15.5OD
+25 dex, 25 inaprov., 25 phenol, 25 lithium=100u
+
+[head=3]OTHER CHEMS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+This is just ones that should be helpful when you need them
+
+[bullet/]Anodynafil|Surgical Anesthetic[5u=40s sleep,1:20 numbness]
+25 [bold]salicylic acid[/bold],25 ethanol, 25 iodine+[bold]hotplate(400k)[/bold]=100u
+
+[bullet/]Psicodine|mind easer(THAVEN)
+Mannitol(brain dmg restore)|30 hydro, 30 water, 30 sugar=90u
+Impedrezene(narcotic)|30 mercury, 30 oxy, 30 water+[bold]HOTPLATE(370k)[/bold]=30u
+40 Mannitol,40 water, 20 imprezene=80u
+
+[head=3]SPRAY CHEMS[/head]  [color=#e5e5e5]██████████████████████████[/color]
+
+These chems allow for application via spraybottle, good for healing many dead or if a hypo is not available.
+
+[bullet/]STYPTIC|Blunt dmg
+25 aluminium,25 hydrogen, 25 oxygen, 25 sulf. acid=100u
+
+[bullet/]SILSUL|Heat+cold dmg{HOTPLATE}
+20 Silver, 20 Chlorine, 20 Ammonia, 20 Oxygen, 20Sulfur=100u

@@ -1,0 +1,46 @@
+# Guide to Chemical Warfare
+[color=#ff0000]█▀  █▀▀  ▀█    [head=3]Guide to Chemical Warfare[/head]
+█     ▀▀█     █    
+▀▀  ▀▀▀  ▀▀    
+[/color]
+
+So, you would like to get creative with your bag of tricks? Well, this field of opportunities is both boutiful and deadly, so long as you have the items required to make it, but as a rule of thumb, do this for every chemical listed as a active bomb:
+
+[bold]Put the Final ingredients in a superheated stasis beaker and hold safely till use.[/bold]
+
+[head=3]EXPLOSIVE BOMBS[/head]  [color=#ff0000]██████████████████████████[/color]
+The standard of the bunch, make sure ALWAYS to use a stasis beaker or separate the final chems, otherwise you'll be dead before anyone else!
+
+[bold][bullet/]Chlorine Trifluoride(ClF3)[/bold]|15 Chlorine, 45 Fluoride stasis
+
+[bold][bullet/]Potassium+Water[/bold]|15 Potassium,45 Water stasis
+
+[bold][head=3]OCTOGEN[/head][/bold][color=#ff0000]██████████████████████████[/color]
+This is the MOST POWERFUL BOMB IN THE STATION AND WILL GIB ANYONE NOT PROTECTED IN IT, so SEPERATE THE FINAL CHEMS UNTIL USE, this takes steps so treat each final chem as their own
+
+[bullet/]Nitric Acid
+EZ nutrient|30 Nitrogen, 30 Phosphorus, 30 Potassium=90u
+Potash|30 Potassium, 30 Chlorine, 30 Sulf. acid=60u
+
+Saltpeter|30 Ez Nutrient, 30 Potash, 30 Nitrogen=60u+water
+-60 Saltpeter, 30 Sulf. Acid=60+30 Pot. Sulfate(good for botany)
+
+
+[bullet/]Hexamine
+Carbon Dioxide|50 Oxygen, 50 Carbon+[bold]HOTPLATE[/bold]=100u(do in chem-master)
+Methane|60 Hydrogen, 20 Carbon Dioxide, 1 aluminum=45+water+1 alumimium
+
+Methanol|30 Methane, 30 Water, 30 Oxygen=90u
+
+Formaldehyde|30 Methanol, 30 oxygen, 1 silver(grind)+[bold]HOTPLATE[/bold]=30u+water+silver
+
+-60 Formaldehyde, 40 Ammonia=100u
+
+[italic] Hexamine+Nitric acid makes Cyclonite, which is less efficient, but is equal to a chinalake[/italic]
+
+[bullet/]Acetic Anhydride
+Ethenone|50 vinegar+[bold]HOTPLATE[/bold]=50u+water
+
+-50 Ethenone, 50 Vinegar+[bold]HOTPLATE[/bold]=50u+water
+
+[bolditalic]-15 Vinegar,15 Acetic Anhydride, 15 Hexamine, 15 Nitric Acid for stasis[/bolditalic]
