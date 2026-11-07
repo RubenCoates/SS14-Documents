@@ -1,29 +1,36 @@
 # Guide to Chemical Warfare
-[color=#ff0000]█▀  █▀▀  ▀█    [head=3]Guide to Chemical Warfare[/head]
-█     ▀▀█     █    
-▀▀  ▀▀▀  ▀▀    
+[color=#ff0000]░░██░░   [head=3]Guide to Chemical Warfare[/head]
+██████ 
+░░██░░ 
 [/color]
 
-So, you would like to get creative with your bag of tricks? Well, this field of opportunities is both boutiful and deadly, so long as you have the items required to make it, but as a rule of thumb, do this for every chemical listed as a active bomb:
+
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+[italic]Written and co-written by Enrique Ludwig, Squeaky Cheesetail,Ahkrhejurlzar Kiimah, Ruben Coates, Crikeshivera, Courier, and Arabella Beedell as a joint document from Interdyne R&D[/italic]
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+
+So, you would like to get creative with your bag of tricks? Well, this field of opportunities is both bountiful and deadly, so long as you have the items required to make it, but as a rule of thumb, do this for every chemical listed as a active bomb:
 
 [bold]Put the Final ingredients in a superheated stasis beaker and hold safely till use.[/bold]
 
-[head=3]EXPLOSIVE BOMBS[/head]  [color=#ff0000]██████████████████████████[/color]
+[head=3]EXPLOSIVE BOMBS[/head]  [color=#ff0000]█████████████████████████[/color]
 The standard of the bunch, make sure ALWAYS to use a stasis beaker or separate the final chems, otherwise you'll be dead before anyone else!
 
-[bold][bullet/]Chlorine Trifluoride(ClF3)[/bold]|15 Chlorine, 45 Fluoride stasis
+[bold][bullet/]Chlorine Trifluoride(ClF3)[/bold]|15 Chlorine, 45 Fluoride stasis [bolditalic](HEAT UP FIRST)[/bolditalic]
 
-[bold][bullet/]Potassium+Water[/bold]|15 Potassium,45 Water stasis
+[bold][bullet/]Potassium+Water[/bold]|15 Potassium, 45 Water stasis
 
 [bold][head=3]OCTOGEN[/head][/bold][color=#ff0000]██████████████████████████[/color]
-This is the MOST POWERFUL BOMB IN THE STATION AND WILL GIB ANYONE NOT PROTECTED IN IT, so SEPERATE THE FINAL CHEMS UNTIL USE, this takes steps so treat each final chem as their own
+This is the MOST POWERFUL BOMB IN THE STATION AND WILL GIB ANYONE NOT PROTECTED IN IT, so SEPARATE THE FINAL CHEMS UNTIL USE.
+This takes steps so treat each final chem as their own.
+[bold]Vestine required.[/bold]
 
 [bullet/]Nitric Acid
 EZ nutrient|30 Nitrogen, 30 Phosphorus, 30 Potassium=90u
 Potash|30 Potassium, 30 Chlorine, 30 Sulf. acid=60u
 
 Saltpeter|30 Ez Nutrient, 30 Potash, 30 Nitrogen=60u+water
--60 Saltpeter, 30 Sulf. Acid=60+30 Pot. Sulfate(good for botany)
+-60 Saltpeter, 30 Sulf. Acid=60+30 Pot. Sulfate (good for botany)
 
 
 [bullet/]Hexamine
@@ -43,4 +50,28 @@ Ethenone|50 vinegar+[bold]HOTPLATE[/bold]=50u+water
 
 -50 Ethenone, 50 Vinegar+[bold]HOTPLATE[/bold]=50u+water
 
-[bolditalic]-15 Vinegar,15 Acetic Anhydride, 15 Hexamine, 15 Nitric Acid for stasis[/bolditalic]
+[bolditalic]-12 Vinegar,12 Acetic Anhydride, 12 Hexamine, 12 Nitric Acid, 12 Vestine for stasis[/bolditalic]
+[bold][head=3]SPECIALIZED GRENADES[/head][/bold][color=#ff0000]████████████████████[/color]
+These should be used when you want a certain benefit to occur, thankfully more simple, though stasis beakers are still a must
+
+[bold][bullet/]EMP (handy for disruption or Borgs!)[/bold]|20 iron, 20 uranium, 20 aluminum stasis
+
+[bold][bullet/]Metal Foam( for escapes/blocking)[/bold]|36 aluminum OR iron( iron preferred),12 foaming agent, 12 Fluorosulfuric acid stasis
+
+[bold][bullet/]Smoke (getaways/chaos/cover)[/bold]|20 Phosphorus, 20 Potassium, 20 Sugar stasis
+
+[bold][head=3]FLAMETHROWERS[/head][/bold][color=#ff0000]██████████████████████████[/color]
+
+Got a knack for arson? Burning moffs alive? Or just challenging the sec with a unique taste? This should be handy for you
+
+First things first: [bold]the container[/bold]. You would either want to use a fire-extinguisher, the Atmos backpacks, or potentially a mop in order to hold the liquid and hit others with it! Choose what you want!
+
+[italic]*For the mop, spill 100u on the floor and then clean it up, preferably in maints due to no one seeing it and cleaning it[/italic]
+[italic]*For the tanks, empty them into the chem-master or use them dry, then hold onto your beaker with the final mix[/italic]
+[bullet/]Napalm (Increases Flammability)|30 Oil, 30 Welding fuel, 30 Ethanol([bold]<570K[/bold]) 90u
+
+[bullet/]Thermite( Burns hot, doesn't increase flammability)|30 Iron, 30 Aluminum, 30 Oxygen=90u
+
+[bullet/][bold] Phlogison( CREATES GASSIOUS PLASMA ON REACTION, KEEP AWAY FROM FIRE)[/bold]| 30 Sulfuric Acid, 30 Plasma, 30 Phosphorus=90u
+
+[bolditalic]- Combine in 1 part phlogison, 2 parts Napalm and/or Thermite for effeciency, then add towards container[/bolditalic]
